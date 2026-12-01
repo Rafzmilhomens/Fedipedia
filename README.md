@@ -12,8 +12,9 @@ Esta é uma enciclopédia não técnica e não oficial sobre o Fediverso.
 **B**
 
 1. [Bamblers](Bamblers)
-2. [Boost](Boost)
-3. [Buscadores](Buscadores)
+2. [Biscoiterça](Biscoiterça)
+3. [Boost](Boost)
+4. [Buscadores](Buscadores)
 
 **E**
 
