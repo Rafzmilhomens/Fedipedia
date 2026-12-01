@@ -110,6 +110,10 @@ Esta é uma enciclopédia não técnica e não oficial sobre o Fediverso.
 - [https://fedidb.com/](https://fedidb.com/)
 	- Dabatase com servidores e clientes que participam do fediverso, claro, aqueles que optaram a serem indexados.
 - https://venhammaismil.pt/primeiros-passos/
+- [https://fediverse.tv/w/6xBA8j5gUZS8i8qid1qPwn](https://fediverse.tv/w/6xBA8j5gUZS8i8qid1qPwn)
+	- Vídeo de 3 minutos de introdução ao Fediverso
+- [https://alquimidia.org/fediverso/](https://alquimidia.org/fediverso/)
+	- Site da Alquimídia com vídeos, informações, notícias, tutoriais e sugestão de plataformas para criar contas.
 
 # CONTAS QUE JÁ COLABORARAM PARA O PROJETO
 
@@ -117,6 +121,7 @@ Esta é uma enciclopédia não técnica e não oficial sobre o Fediverso.
 - @fabianny@masto.donte.com.br
 - @caiocgo@bolha.us
 - @leomsluz@organica.social
+- @skarnio@alquimidia.social.br
 
 # Sobre Mim
 
